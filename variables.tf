@@ -44,3 +44,9 @@ variable "soa_record_ttl" {
     is not recommended for production. Typical production values are in the range of 300 to 3600.
     EOT
 }
+
+variable "vpc_ids" {
+  type        = list(string)
+  description = "The VPC IDs to associate with a private hosted zone. If not set, a public hosted zone will be created."
+  default     = []
+}
